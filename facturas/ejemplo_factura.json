@@ -1,0 +1,28 @@
+{
+  "cliente": {
+    "nombre": "Cliente de Ejemplo",
+    "direccion": "Dirección del cliente",
+    "ciudad": "Managua",
+    "pais": "Nicaragua",
+    "ruc": "001-000000-0000A",
+    "telefono": "+505 8888 8888",
+    "email": "cliente@correo.com"
+  },
+  "items": [
+    {
+      "cantidad": 1,
+      "codigo": "SRV-01",
+      "descripcion": "Servidor dedicado - 1 Gbps sin límite - Mensual",
+      "precio": 400.00
+    },
+    {
+      "cantidad": 2,
+      "codigo": "IP-29",
+      "descripcion": "Bloque adicional de IPs /29",
+      "precio": 15.00
+    }
+  ],
+  "descuento": 0,
+  "estado": "Pendiente",
+  "notas": "Gracias por su preferencia."
+}

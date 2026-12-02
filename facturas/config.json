@@ -1,0 +1,25 @@
+{
+  "emisor": {
+    "nombre": "Tu Negocio S.A.",
+    "direccion": "Dirección de tu negocio",
+    "ciudad": "Managua",
+    "pais": "Nicaragua",
+    "ruc": "J0000000000000",
+    "telefono": "+505 0000 0000",
+    "email": "ventas@tunegocio.com",
+    "web": "www.tunegocio.com",
+    "logo": ""
+  },
+  "titulo": "FACTURA",
+  "moneda": "$",
+  "iva": 15,
+  "dias_vencimiento": 15,
+  "formato_fecha": "%d/%m/%Y",
+  "color": "#1f4e79",
+  "prefijo": "F-",
+  "inicio_consecutivo": 1,
+  "relleno": 6,
+  "digitos_aleatorio": 7,
+  "forma_pago": "Transferencia bancaria a la cuenta 000-000000-0 (Banco XYZ) a nombre de Tu Negocio S.A.",
+  "pie": "Tu Negocio S.A.  -  Managua, Nicaragua  -  www.tunegocio.com"
+}
